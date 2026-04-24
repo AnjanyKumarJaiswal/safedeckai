@@ -1,0 +1,69 @@
+/* ── Status Bar ──────────────────────────────────────────────────── */
+.statusbar {
+  height: 26px;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--surface-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-lg);
+  flex-shrink: 0;
+}
+
+.statusbar__left,
+.statusbar__right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.statusbar__item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.statusbar__dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+
+.statusbar__dot--green {
+  background: var(--status-online);
+  box-shadow: 0 0 4px var(--status-online);
+}
+
+.statusbar__dot--yellow {
+  background: var(--status-analyzing);
+}
+
+.statusbar__dot--red {
+  background: var(--threat-5);
+  animation: blink-slow 2s ease-in-out infinite;
+}
+
+.statusbar__separator {
+  width: 1px;
+  height: 12px;
+  background: var(--surface-border);
+}
+
+.statusbar__model {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  padding: 1px 6px;
+  background: var(--bg-card);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--surface-border);
+}
+
+.statusbar__version {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  opacity: 0.6;
+}
